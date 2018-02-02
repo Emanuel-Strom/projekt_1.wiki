@@ -1,3 +1,11 @@
+# 2018 02 02
+
+## Vad har jag gjort idag?
+Idag har jag färdigställt mitt grid system och börjat med att lägga in alla element på rätt ställen.
+
+## Vad ska jag göra nästa gång?
+Nästa gång ska jag fortsätta med att lägga in allting. Jag upptäckte även att jag har element att jag har några element kvar att skapa. Jag skall även börja fixa med bilder till sidan.
+
 # 2018 01 26
 
 ## Vad har jag gjort idag?
