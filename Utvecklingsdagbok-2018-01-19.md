@@ -1,4 +1,4 @@
-# Utvecklingsdagbok 2018 01 26
+# 2018 01 26
 
 ## Vad har jag gjort idag?
 
