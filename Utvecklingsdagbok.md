@@ -1,3 +1,11 @@
+# 2018 02 09
+
+## Vad har jag gjort idag
+Idag har jag praktiskt taget färdigställt all funktionalitet på första sidan, endast det estetiska är kvar.
+
+## Vad ska jag göra nästa gång?
+Jag ska fixa alla färger och bilder på första sidan och förhoppningsvis börja med en av de andra sidorna
+
 # 2018 02 02
 
 ## Vad har jag gjort idag?
