@@ -1,6 +1,14 @@
+# 2018 03 02
+
+## vad har jag gjort idag?
+Idag har jag blivit helt färdig med "huvud" sidan och har börjat lite smått på den andra av 3 sidor.
+
+## vad ska jag göra nästa gång
+Eftersom detta var den sista lektionen så kommer jag att fortsätta arbeta hemma, men då det mesta av arbetet som kvarstår är att kopiera redan existerande kod och lite små justeringar. 
+
 # 2018 02 09
 
-## Vad har jag gjort idag
+## Vad har jag gjort idag?
 Idag har jag praktiskt taget färdigställt all funktionalitet på första sidan, endast det estetiska är kvar.
 
 ## Vad ska jag göra nästa gång?
