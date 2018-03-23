@@ -1,3 +1,11 @@
+# 2018 03 23
+
+#Vad har jag gjort idag?
+Idag har jag brottats med Photoshop och äntligen fått min bild att bli som jag vill.
+
+## Vad har jag lärt mig/ vad har varit svårt?
+Jag har åter lärt mig lite Photoshop och... det var svårt...
+
 # 2018 03 02
 
 ## vad har jag gjort idag?
